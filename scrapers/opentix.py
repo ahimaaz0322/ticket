@@ -210,4 +210,119 @@ def parse_event_from_dom(page, event_id: str, booking_url: str) -> dict | None:
             continue
 
         after_snippet = body_text[m.end() : m.end() + 80]
-        venue_match = re.search(r"([^\n\r]{2,25}(?:劇場|劇院|演藝廳|音樂廳|中心|空間|廳
+        venue_match = re.search(r"([^\n\r]{2,25}(?:劇場|劇院|演藝廳|音樂廳|中心|空間|廳|館|基地|盒子))", after_snippet)
+        venue = venue_match.group(1).strip() if venue_match else "場館詳見官網"
+
+        sessions.append({
+            "id": f"opentix_{event_id}_dom_{idx}",
+            "start_time": start_iso,
+            "end_time": add_default_duration(start_iso),
+            "city": extract_city(venue),
+            "venue": venue,
+            "sale_status": "ON_SALE",
+        })
+
+    if not sessions:
+        return None
+
+    return {
+        "id": f"opentix_{event_id}",
+        "platform": "opentix",
+        "title": title,
+        "category": category,
+        "tags": tags,
+        "min_price": min_price,
+        "max_price": max_price,
+        "booking_url": booking_url,
+        "sessions": sessions,
+    }
+
+
+def fetch_opentix_shows(max_events: int = 35) -> list[dict]:
+    shows = []
+    # 同時涵蓋戲劇分類頁與關鍵字搜尋頁，避免單一入口改版或載入慢
+    entry_urls = [
+        "https://www.opentix.life/search/category/1441566039451840513",
+        "https://www.opentix.life/search?q=%E9%9F%B3%E6%A8%82%E5%8A%87",
+        "https://www.opentix.life/search?q=%E8%88%9E%E5%8F%B0%E5%8A%87",
+    ]
+
+    with sync_playwright() as p:
+        browser = p.chromium.launch(
+            headless=True,
+            args=["--disable-blink-features=AutomationControlled", "--no-sandbox"],
+        )
+        context = browser.new_context(
+            user_agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36",
+            viewport={"width": 1280, "height": 900},
+            locale="zh-TW",
+        )
+        context.add_init_script("Object.defineProperty(navigator, 'webdriver', {get: () => undefined})")
+        page = context.new_page()
+
+        event_links = {}
+        for url in entry_urls:
+            try:
+                # 改用 commit 避免被背景長連線卡死 networkidle
+                page.goto(url, wait_until="commit", timeout=45000)
+                page.wait_for_selector("a[href*='/event/']", timeout=15000)
+                page.wait_for_timeout(1500)
+
+                for _ in range(3):
+                    page.mouse.wheel(0, 2500)
+                    page.wait_for_timeout(1000)
+
+                anchors = page.locator("a[href*='/event/']").all()
+                for a in anchors:
+                    href = a.get_attribute("href") or ""
+                    m = re.search(r"/event/(\d+)", href)
+                    if m:
+                        eid = m.group(1)
+                        event_links[eid] = f"https://www.opentix.life/event/{eid}"
+            except Exception as e:
+                print(f"[OPENTIX 列表頁載入警告] {url}: {e}")
+
+        print(f"OPENTIX 共偵測到 {len(event_links)} 個不重複節目連結，準備抓取前 {max_events} 筆詳情...")
+
+        for eid, event_url in list(event_links.items())[:max_events]:
+            captured_payloads = []
+
+            def handle_response(response):
+                try:
+                    if eid in response.url and "application/json" in (response.headers.get("content-type") or ""):
+                        captured_payloads.append(response.json())
+                except Exception:
+                    pass
+
+            page.on("response", handle_response)
+            try:
+                page.goto(event_url, wait_until="commit", timeout=35000)
+                page.wait_for_selector("h1", timeout=12000)
+                page.wait_for_timeout(1500)
+
+                parsed_show = None
+                for payload in captured_payloads:
+                    if isinstance(payload, dict):
+                        parsed_show = parse_event_from_api_payload(eid, payload, event_url)
+                        if parsed_show:
+                            break
+
+                if not parsed_show:
+                    parsed_show = parse_event_from_dom(page, eid, event_url)
+
+                if parsed_show:
+                    shows.append(parsed_show)
+                    print(f"  ✓ 已抓取：{parsed_show['title']}（{len(parsed_show['sessions'])} 場）")
+            except Exception as e:
+                print(f"  ✗ 節目 {eid} 解析略過: {e}")
+            finally:
+                page.remove_listener("response", handle_response)
+
+        browser.close()
+
+    return shows
+
+
+if __name__ == "__main__":
+    result = fetch_opentix_shows(max_events=5)
+    print(json.dumps(result, ensure_ascii=False, indent=2))
