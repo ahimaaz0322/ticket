@@ -1,6 +1,150 @@
 {
-  "updated_at": "2026-12-21 12:32:19",
+  "updated_at": "2026-12-22 04:37:36",
   "shows": [
+    {
+      "id": "opentix_2120101429201674241",
+      "platform": "opentix",
+      "title": "【相聲瓦舍】《嘿名單》",
+      "category": "傳統戲曲",
+      "tags": [
+        "親子家庭"
+      ],
+      "min_price": 300,
+      "max_price": 2000,
+      "booking_url": "https://www.opentix.life/event/2120101429201674241",
+      "sessions": [
+        {
+          "id": "opentix_2120101429201674241_dom_0",
+          "start_time": "2027-04-16T19:30:00+08:00",
+          "end_time": "2027-04-16T22:00:00+08:00",
+          "city": "台北市",
+          "venue": "臺北市政大樓親子劇場",
+          "sale_status": "ON_SALE"
+        },
+        {
+          "id": "opentix_2120101429201674241_dom_1",
+          "start_time": "2027-04-17T14:30:00+08:00",
+          "end_time": "2027-04-17T17:00:00+08:00",
+          "city": "台北市",
+          "venue": "臺北市政大樓親子劇場",
+          "sale_status": "ON_SALE"
+        },
+        {
+          "id": "opentix_2120101429201674241_dom_2",
+          "start_time": "2027-04-17T19:30:00+08:00",
+          "end_time": "2027-04-17T22:00:00+08:00",
+          "city": "台北市",
+          "venue": "臺北市政大樓親子劇場",
+          "sale_status": "ON_SALE"
+        },
+        {
+          "id": "opentix_2120101429201674241_dom_3",
+          "start_time": "2027-04-18T14:30:00+08:00",
+          "end_time": "2027-04-18T17:00:00+08:00",
+          "city": "台北市",
+          "venue": "臺北市政大樓親子劇場",
+          "sale_status": "ON_SALE"
+        }
+      ]
+    },
+    {
+      "id": "opentix_2120440297752006657",
+      "platform": "opentix",
+      "title": "狂美十週年系列音樂會IV《風起桃源》",
+      "category": "舞台劇",
+      "tags": [
+        "台灣原創"
+      ],
+      "min_price": 600,
+      "max_price": 2600,
+      "booking_url": "https://www.opentix.life/event/2120440297752006657",
+      "sessions": [
+        {
+          "id": "opentix_2120440297752006657_dom_0",
+          "start_time": "2027-09-01T19:30:00+08:00",
+          "end_time": "2027-09-01T22:00:00+08:00",
+          "city": "其他",
+          "venue": "場館詳見官網",
+          "sale_status": "ON_SALE"
+        },
+        {
+          "id": "opentix_2120440297752006657_dom_2",
+          "start_time": "2026-12-22T19:30:00+08:00",
+          "end_time": "2026-12-22T22:00:00+08:00",
+          "city": "其他",
+          "venue": "場館詳見官網",
+          "sale_status": "ON_SALE"
+        }
+      ]
+    },
+    {
+      "id": "opentix_2109856957153705984",
+      "platform": "opentix",
+      "title": "狂美十週年系列音樂會III《天方夜譚》",
+      "category": "舞台劇",
+      "tags": [
+        "文學改編"
+      ],
+      "min_price": 600,
+      "max_price": 2600,
+      "booking_url": "https://www.opentix.life/event/2109856957153705984",
+      "sessions": [
+        {
+          "id": "opentix_2109856957153705984_dom_0",
+          "start_time": "2027-05-09T14:30:00+08:00",
+          "end_time": "2027-05-09T17:00:00+08:00",
+          "city": "其他",
+          "venue": "場館詳見官網",
+          "sale_status": "ON_SALE"
+        },
+        {
+          "id": "opentix_2109856957153705984_dom_2",
+          "start_time": "2027-01-09T19:30:00+08:00",
+          "end_time": "2027-01-09T22:00:00+08:00",
+          "city": "其他",
+          "venue": "場館詳見官網",
+          "sale_status": "ON_SALE"
+        }
+      ]
+    },
+    {
+      "id": "opentix_2130909505752645633",
+      "platform": "opentix",
+      "title": "【2027 TSO推廣系列】第16屆明日之星優勝者音樂會",
+      "category": "舞台劇",
+      "tags": [
+        "親子家庭"
+      ],
+      "min_price": 0,
+      "max_price": 0,
+      "booking_url": "https://www.opentix.life/event/2130909505752645633",
+      "sessions": [
+        {
+          "id": "opentix_2130909505752645633_dom_0",
+          "start_time": "2027-01-16T14:30:00+08:00",
+          "end_time": "2027-01-16T17:00:00+08:00",
+          "city": "其他",
+          "venue": "選擇場館",
+          "sale_status": "ON_SALE"
+        },
+        {
+          "id": "opentix_2130909505752645633_dom_2",
+          "start_time": "2027-03-17T19:00:00+08:00",
+          "end_time": "2027-03-17T21:30:00+08:00",
+          "city": "其他",
+          "venue": "場館詳見官網",
+          "sale_status": "ON_SALE"
+        },
+        {
+          "id": "opentix_2130909505752645633_dom_3",
+          "start_time": "2026-12-30T19:30:00+08:00",
+          "end_time": "2026-12-30T22:00:00+08:00",
+          "city": "其他",
+          "venue": "場館詳見官網",
+          "sale_status": "ON_SALE"
+        }
+      ]
+    },
     {
       "id": "opentix_2059243467760234496",
       "platform": "opentix",
@@ -112,113 +256,22 @@
       ]
     },
     {
-      "id": "opentix_2125849788414623745",
+      "id": "opentix_2100799903336443905",
       "platform": "opentix",
-      "title": "果陀劇場《人生清理員》暖心舞台劇",
+      "title": "金采合唱團「風聲水起」十一週年公益關懷音樂會",
       "category": "舞台劇",
       "tags": [
+        "台灣原創",
         "文學改編"
       ],
-      "min_price": 800,
-      "max_price": 3200,
-      "booking_url": "https://www.opentix.life/event/2125849788414623745",
+      "min_price": 600,
+      "max_price": 600,
+      "booking_url": "https://www.opentix.life/event/2100799903336443905",
       "sessions": [
         {
-          "id": "opentix_2125849788414623745_dom_0",
-          "start_time": "2027-04-23T19:30:00+08:00",
-          "end_time": "2027-04-23T22:00:00+08:00",
-          "city": "其他",
-          "venue": "場館詳見官網",
-          "sale_status": "ON_SALE"
-        },
-        {
-          "id": "opentix_2125849788414623745_dom_1",
-          "start_time": "2027-04-24T14:30:00+08:00",
-          "end_time": "2027-04-24T17:00:00+08:00",
-          "city": "其他",
-          "venue": "場館詳見官網",
-          "sale_status": "ON_SALE"
-        },
-        {
-          "id": "opentix_2125849788414623745_dom_2",
-          "start_time": "2027-04-24T19:30:00+08:00",
-          "end_time": "2027-04-24T22:00:00+08:00",
-          "city": "其他",
-          "venue": "場館詳見官網",
-          "sale_status": "ON_SALE"
-        },
-        {
-          "id": "opentix_2125849788414623745_dom_3",
-          "start_time": "2027-04-25T14:30:00+08:00",
-          "end_time": "2027-04-25T17:00:00+08:00",
-          "city": "其他",
-          "venue": "場館詳見官網",
-          "sale_status": "ON_SALE"
-        },
-        {
-          "id": "opentix_2125849788414623745_dom_7",
-          "start_time": "2027-04-30T14:30:00+08:00",
-          "end_time": "2027-04-30T17:00:00+08:00",
-          "city": "其他",
-          "venue": "場館詳見官網",
-          "sale_status": "ON_SALE"
-        },
-        {
-          "id": "opentix_2125849788414623745_dom_8",
-          "start_time": "2027-05-01T14:30:00+08:00",
-          "end_time": "2027-05-01T17:00:00+08:00",
-          "city": "桃園市",
-          "venue": "桃園展演中心展演廳",
-          "sale_status": "ON_SALE"
-        },
-        {
-          "id": "opentix_2125849788414623745_dom_9",
-          "start_time": "2027-06-26T19:30:00+08:00",
-          "end_time": "2027-06-26T22:00:00+08:00",
-          "city": "桃園市",
-          "venue": "桃園展演中心展演廳",
-          "sale_status": "ON_SALE"
-        },
-        {
-          "id": "opentix_2125849788414623745_dom_10",
-          "start_time": "2027-06-27T14:30:00+08:00",
-          "end_time": "2027-06-27T17:00:00+08:00",
-          "city": "桃園市",
-          "venue": "桃園展演中心展演廳",
-          "sale_status": "ON_SALE"
-        },
-        {
-          "id": "opentix_2125849788414623745_dom_11",
-          "start_time": "2027-07-10T19:30:00+08:00",
-          "end_time": "2027-07-10T22:00:00+08:00",
-          "city": "台北市",
-          "venue": "※ 116年城市舞台駐館",
-          "sale_status": "ON_SALE"
-        },
-        {
-          "id": "opentix_2125849788414623745_dom_12",
-          "start_time": "2027-07-11T14:30:00+08:00",
-          "end_time": "2027-07-11T17:00:00+08:00",
-          "city": "台北市",
-          "venue": "※ 116年城市舞台駐館",
-          "sale_status": "ON_SALE"
-        }
-      ]
-    },
-    {
-      "id": "opentix_2132385576023711745",
-      "platform": "opentix",
-      "title": "《共響》2027欣築樂系統 × 校際直笛合奏團聯合音樂會",
-      "category": "舞台劇",
-      "tags": [],
-      "min_price": 300,
-      "max_price": 500,
-      "booking_url": "https://www.opentix.life/event/2132385576023711745",
-      "sessions": [
-        {
-          "id": "opentix_2132385576023711745_dom_0",
-          "start_time": "2027-01-06T19:00:00+08:00",
-          "end_time": "2027-01-06T21:30:00+08:00",
+          "id": "opentix_2100799903336443905_dom_0",
+          "start_time": "2027-02-27T14:00:00+08:00",
+          "end_time": "2027-02-27T16:30:00+08:00",
           "city": "其他",
           "venue": "選擇場館",
           "sale_status": "ON_SALE"
@@ -226,175 +279,27 @@
       ]
     },
     {
-      "id": "opentix_2104823478196736001",
+      "id": "opentix_2090271128120614912",
       "platform": "opentix",
-      "title": "我看了什麼",
-      "category": "舞台劇",
-      "tags": [
-        "喜劇"
-      ],
-      "min_price": 600,
-      "max_price": 1200,
-      "booking_url": "https://www.opentix.life/event/2104823478196736001",
-      "sessions": [
-        {
-          "id": "opentix_2104823478196736001_dom_0",
-          "start_time": "2027-01-22T19:30:00+08:00",
-          "end_time": "2027-01-22T22:00:00+08:00",
-          "city": "其他",
-          "venue": "場館詳見官網",
-          "sale_status": "ON_SALE"
-        },
-        {
-          "id": "opentix_2104823478196736001_dom_1",
-          "start_time": "2027-01-23T15:00:00+08:00",
-          "end_time": "2027-01-23T17:30:00+08:00",
-          "city": "其他",
-          "venue": "場館詳見官網",
-          "sale_status": "ON_SALE"
-        },
-        {
-          "id": "opentix_2104823478196736001_dom_2",
-          "start_time": "2027-01-23T19:30:00+08:00",
-          "end_time": "2027-01-23T22:00:00+08:00",
-          "city": "其他",
-          "venue": "場館詳見官網",
-          "sale_status": "ON_SALE"
-        },
-        {
-          "id": "opentix_2104823478196736001_dom_3",
-          "start_time": "2027-01-24T15:00:00+08:00",
-          "end_time": "2027-01-24T17:30:00+08:00",
-          "city": "其他",
-          "venue": "場館詳見官網",
-          "sale_status": "ON_SALE"
-        },
-        {
-          "id": "opentix_2104823478196736001_dom_4",
-          "start_time": "2026-12-26T19:30:00+08:00",
-          "end_time": "2026-12-26T22:00:00+08:00",
-          "city": "其他",
-          "venue": "場館詳見官網",
-          "sale_status": "ON_SALE"
-        }
-      ]
-    },
-    {
-      "id": "opentix_2099675200914427904",
-      "platform": "opentix",
-      "title": "狂美《璀璨經典百老匯》交響音樂會-2027震撼再現",
-      "category": "音樂劇",
-      "tags": [
-        "音樂劇",
-        "文學改編",
-        "百老匯/國際"
-      ],
-      "min_price": 600,
-      "max_price": 2600,
-      "booking_url": "https://www.opentix.life/event/2099675200914427904",
-      "sessions": [
-        {
-          "id": "opentix_2099675200914427904_dom_0",
-          "start_time": "2027-01-02T14:30:00+08:00",
-          "end_time": "2027-01-02T17:00:00+08:00",
-          "city": "台北市",
-          "venue": "國家音樂廳",
-          "sale_status": "ON_SALE"
-        },
-        {
-          "id": "opentix_2099675200914427904_dom_1",
-          "start_time": "2027-04-30T14:30:00+08:00",
-          "end_time": "2027-04-30T17:00:00+08:00",
-          "city": "台北市",
-          "venue": "國家音樂廳",
-          "sale_status": "ON_SALE"
-        }
-      ]
-    },
-    {
-      "id": "opentix_2107041309473828865",
-      "platform": "opentix",
-      "title": "職男人生12-愛拼才會贏",
-      "category": "舞台劇",
-      "tags": [
-        "喜劇"
-      ],
-      "min_price": 600,
-      "max_price": 1400,
-      "booking_url": "https://www.opentix.life/event/2107041309473828865",
-      "sessions": [
-        {
-          "id": "opentix_2107041309473828865_dom_0",
-          "start_time": "2027-01-15T19:30:00+08:00",
-          "end_time": "2027-01-15T22:00:00+08:00",
-          "city": "桃園市",
-          "venue": "桃園展演中心展演廳",
-          "sale_status": "ON_SALE"
-        },
-        {
-          "id": "opentix_2107041309473828865_dom_1",
-          "start_time": "2027-01-16T15:00:00+08:00",
-          "end_time": "2027-01-16T17:30:00+08:00",
-          "city": "桃園市",
-          "venue": "桃園展演中心展演廳",
-          "sale_status": "ON_SALE"
-        },
-        {
-          "id": "opentix_2107041309473828865_dom_2",
-          "start_time": "2027-01-16T19:30:00+08:00",
-          "end_time": "2027-01-16T22:00:00+08:00",
-          "city": "桃園市",
-          "venue": "桃園展演中心展演廳",
-          "sale_status": "ON_SALE"
-        },
-        {
-          "id": "opentix_2107041309473828865_dom_3",
-          "start_time": "2027-01-17T15:00:00+08:00",
-          "end_time": "2027-01-17T17:30:00+08:00",
-          "city": "桃園市",
-          "venue": "桃園展演中心展演廳",
-          "sale_status": "ON_SALE"
-        },
-        {
-          "id": "opentix_2107041309473828865_dom_4",
-          "start_time": "2026-12-26T19:30:00+08:00",
-          "end_time": "2026-12-26T22:00:00+08:00",
-          "city": "其他",
-          "venue": "場館詳見官網",
-          "sale_status": "ON_SALE"
-        }
-      ]
-    },
-    {
-      "id": "opentix_2115013521218473985",
-      "platform": "opentix",
-      "title": "【ESO大師精選】命運迴旋——梵志登與ESO",
+      "title": "《弦舞歐洲》富爾敦室內樂團 2026 臺灣巡迴音樂會",
       "category": "舞台劇",
       "tags": [],
-      "min_price": 300,
-      "max_price": 3600,
-      "booking_url": "https://www.opentix.life/event/2115013521218473985",
+      "min_price": 500,
+      "max_price": 1000,
+      "booking_url": "https://www.opentix.life/event/2090271128120614912",
       "sessions": [
         {
-          "id": "opentix_2115013521218473985_dom_0",
-          "start_time": "2027-01-22T19:30:00+08:00",
-          "end_time": "2027-01-22T22:00:00+08:00",
+          "id": "opentix_2090271128120614912_dom_0",
+          "start_time": "2026-12-22T19:30:00+08:00",
+          "end_time": "2026-12-22T22:00:00+08:00",
           "city": "台北市",
-          "venue": "國家音樂廳",
+          "venue": "國家兩廳院演奏廳",
           "sale_status": "ON_SALE"
         },
         {
-          "id": "opentix_2115013521218473985_dom_1",
-          "start_time": "2027-01-23T19:30:00+08:00",
-          "end_time": "2027-01-23T22:00:00+08:00",
-          "city": "台北市",
-          "venue": "國家音樂廳",
-          "sale_status": "ON_SALE"
-        },
-        {
-          "id": "opentix_2115013521218473985_dom_2",
-          "start_time": "2027-03-17T19:00:00+08:00",
-          "end_time": "2027-03-17T21:30:00+08:00",
+          "id": "opentix_2090271128120614912_dom_1",
+          "start_time": "2027-01-01T14:30:00+08:00",
+          "end_time": "2027-01-01T17:00:00+08:00",
           "city": "其他",
           "venue": "場館詳見官網",
           "sale_status": "ON_SALE"
@@ -402,62 +307,29 @@
       ]
     },
     {
-      "id": "opentix_2127949730034880513",
+      "id": "opentix_2118254361495748609",
       "platform": "opentix",
-      "title": "「聽你 聽我」台北世紀合唱團創團四十週年團慶音樂會",
+      "title": "2026嘉義市國際管樂節-泰國拉維尼特邦卡奧管樂團",
       "category": "舞台劇",
       "tags": [
-        "文學改編",
         "親子家庭"
       ],
-      "min_price": 600,
-      "max_price": 1200,
-      "booking_url": "https://www.opentix.life/event/2127949730034880513",
+      "min_price": 200,
+      "max_price": 500,
+      "booking_url": "https://www.opentix.life/event/2118254361495748609",
       "sessions": [
         {
-          "id": "opentix_2127949730034880513_dom_0",
-          "start_time": "2027-01-24T19:30:00+08:00",
-          "end_time": "2027-01-24T22:00:00+08:00",
-          "city": "其他",
-          "venue": "選擇場館",
-          "sale_status": "ON_SALE"
-        },
-        {
-          "id": "opentix_2127949730034880513_dom_2",
-          "start_time": "2026-12-23T19:00:00+08:00",
-          "end_time": "2026-12-23T21:30:00+08:00",
+          "id": "opentix_2118254361495748609_dom_0",
+          "start_time": "2026-12-23T19:30:00+08:00",
+          "end_time": "2026-12-23T22:00:00+08:00",
           "city": "其他",
           "venue": "場館詳見官網",
           "sale_status": "ON_SALE"
         },
         {
-          "id": "opentix_2127949730034880513_dom_3",
-          "start_time": "2026-12-28T19:30:00+08:00",
-          "end_time": "2026-12-28T22:00:00+08:00",
-          "city": "其他",
-          "venue": "場館詳見官網",
-          "sale_status": "ON_SALE"
-        },
-        {
-          "id": "opentix_2127949730034880513_dom_4",
-          "start_time": "2027-02-18T19:30:00+08:00",
-          "end_time": "2027-02-18T22:00:00+08:00",
-          "city": "其他",
-          "venue": "場館詳見官網",
-          "sale_status": "ON_SALE"
-        },
-        {
-          "id": "opentix_2127949730034880513_dom_5",
-          "start_time": "2027-02-17T19:30:00+08:00",
-          "end_time": "2027-02-17T22:00:00+08:00",
-          "city": "其他",
-          "venue": "場館詳見官網",
-          "sale_status": "ON_SALE"
-        },
-        {
-          "id": "opentix_2127949730034880513_dom_6",
-          "start_time": "2027-02-25T19:30:00+08:00",
-          "end_time": "2027-02-25T22:00:00+08:00",
+          "id": "opentix_2118254361495748609_dom_2",
+          "start_time": "2026-12-26T14:30:00+08:00",
+          "end_time": "2026-12-26T17:00:00+08:00",
           "city": "其他",
           "venue": "場館詳見官網",
           "sale_status": "ON_SALE"
