@@ -1,0 +1,45 @@
+{
+  "updated_at": "2026-12-21 11:39:57 (初始測試資料)",
+  "shows": [
+    {
+      "id": "opentix_sample_01",
+      "platform": "opentix",
+      "title": "【測試場次】原創音樂劇《街角排練室》",
+      "category": "音樂劇",
+      "tags": ["台灣原創", "喜劇"],
+      "min_price": 800,
+      "max_price": 2600,
+      "booking_url": "https://www.opentix.life/",
+      "sessions": [
+        {
+          "id": "opentix_sample_01_202612261430",
+          "start_time": "2026-12-26T14:30:00+08:00",
+          "end_time": "2026-12-26T17:00:00+08:00",
+          "city": "台北市",
+          "venue": "水源劇場",
+          "sale_status": "ON_SALE"
+        }
+      ]
+    },
+    {
+      "id": "tixfun_sample_01",
+      "platform": "tixfun",
+      "title": "【測試場次】當代舞台劇《平行時空劇團》",
+      "category": "舞台劇",
+      "tags": ["推理懸疑", "小劇場"],
+      "min_price": 600,
+      "max_price": 1800,
+      "booking_url": "https://tixfun.com/",
+      "sessions": [
+        {
+          "id": "tixfun_sample_01_202612261430",
+          "start_time": "2026-12-26T14:30:00+08:00",
+          "end_time": "2026-12-26T16:45:00+08:00",
+          "city": "台北市",
+          "venue": "臺北表演藝術中心 藍盒子",
+          "sale_status": "ON_SALE"
+        }
+      ]
+    }
+  ]
+}
